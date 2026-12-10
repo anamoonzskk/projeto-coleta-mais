@@ -180,31 +180,6 @@ function HomePage({ onNavigate }) {
           </div>
         </section>
 
-        <section className="info-banner">
-          <div className="info-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none">
-              <path
-                d="M20 4c-7.5 0-13 3.3-13 9a6 6 0 0 0 6 6c5.7 0 7-7.5 7-15Z"
-                stroke="currentColor"
-                strokeWidth="1.7"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M4 21c2-5 5.2-8.2 10-11"
-                stroke="currentColor"
-                strokeWidth="1.7"
-                strokeLinecap="round"
-              />
-            </svg>
-          </div>
-          <div>
-            <h4>Coleta consciente, cidade melhor.</h4>
-            <p>
-              Em caso de falha, registre uma ocorrência para a equipe
-              responsável.
-            </p>
-          </div>
-        </section>
       </main>
     </div>
   );

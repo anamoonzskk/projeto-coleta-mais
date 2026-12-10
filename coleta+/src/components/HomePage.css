@@ -235,44 +235,6 @@
   color: var(--home-forest);
 }
 
-.info-banner {
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  gap: 1.1rem;
-  margin-top: clamp(2.5rem, 5vw, 3.75rem);
-  padding: 1.5rem 1.75rem;
-  border: 1px solid #d5e4d4;
-  border-radius: 18px;
-  background: var(--home-soft);
-}
-
-.info-icon {
-  width: 52px;
-  height: 52px;
-  background: rgb(255 255 255 / 70%);
-}
-
-.info-icon svg {
-  width: 27px;
-  height: 27px;
-}
-
-.info-banner h4 {
-  margin: 0 0 0.35rem;
-  color: var(--home-forest);
-  font-size: 1.15rem;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-.info-banner p {
-  margin: 0;
-  color: #53645a;
-  font-size: 0.95rem;
-  line-height: 1.55;
-}
-
 @media (max-width: 900px) {
   .coleta-main {
     padding-top: 2rem;
@@ -352,22 +314,6 @@
     padding: 1.4rem;
   }
 
-  .info-banner {
-    align-items: flex-start;
-    gap: 0.85rem;
-    margin-top: 2rem;
-    padding: 1.2rem;
-  }
-
-  .info-icon {
-    width: 44px;
-    height: 44px;
-  }
-
-  .info-icon svg {
-    width: 24px;
-    height: 24px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

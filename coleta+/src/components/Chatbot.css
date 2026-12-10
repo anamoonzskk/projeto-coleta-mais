@@ -3,6 +3,7 @@
   right: 24px;
   bottom: 24px;
   z-index: 9999;
+  pointer-events: none;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -12,6 +13,7 @@
 
 .chatbot-botao {
   display: inline-flex;
+  pointer-events: auto;
   min-height: 50px;
   align-items: center;
   justify-content: center;
