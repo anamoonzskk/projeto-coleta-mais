@@ -260,46 +260,10 @@ A hospedagem permitirá o acesso à área pública e ao painel administrativo em
 
 ## Status do projeto
 
-### Etapas concluídas
-
-- [x] Identificação do problema.
-- [x] Definição dos objetivos.
-- [x] Planejamento do MVP.
-- [x] Prototipação das interfaces.
-- [x] Desenvolvimento da identidade visual.
-- [x] Configuração do React e Vite.
-- [x] Desenvolvimento das páginas públicas.
-- [x] Criação do banco de dados.
-- [x] Integração com o Supabase.
-- [x] Implementação do registro de ocorrências.
-- [x] Implementação da consulta de horários.
-- [x] Implementação da página de avisos.
-- [x] Implementação da autenticação administrativa.
-- [x] Desenvolvimento do painel administrativo.
-- [x] Gerenciamento de ocorrências.
-- [x] Gerenciamento de avisos.
-- [x] Gerenciamento de horários.
-- [x] Configuração das políticas de segurança.
-- [x] Configuração das variáveis de ambiente.
-- [x] Testes das funcionalidades.
-- [x] Documentação do projeto.
-
-### Etapas finais
-
-- [ ] Testes finais de segurança.
-- [ ] Verificação da responsividade.
-- [ ] Validação do build de produção.
-- [ ] Atualização final do repositório.
-- [ ] Publicação na Vercel.
-- [ ] Testes da aplicação publicada.
 
 ## Possíveis melhorias futuras
 
 - Notificações sobre alterações na coleta.
-- Mapa interativo dos bairros atendidos.
-- Acompanhamento de ocorrências pelos moradores.
-- Relatórios e indicadores administrativos.
-- Integração com informações oficiais do município.
 - Ampliação dos recursos de acessibilidade.
 - Melhorias contínuas de segurança e desempenho.
 
