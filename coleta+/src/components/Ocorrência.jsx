@@ -299,6 +299,55 @@ function OcorrenciaForm() {
                 Primavera
               </option>
 
+              <option value="Três Portos">
+Três Portos
+         
+              </option>
+                            <option value="Tamandaré">
+                Tamandaré
+              </option>
+
+              <option value="Santo Inácio">
+                Santo Inácio
+              </option>
+
+                            <option value="Liberdade">
+                Liberdade
+              </option>
+
+              <option value="Três Marias">
+                Três Marias
+              </option>
+
+              <option value="Novo Esteio">
+                Novo Esteio
+              </option>
+
+              <option value="Industrial">
+                Industrial
+              </option>
+
+              <option value="São Sebastião">
+                São Sebastião
+              </option>
+
+              <option value="Olímpica">
+                Olímpica
+              </option>
+
+              <option value="Santo Inácio">
+                Santo Inácio
+              </option>
+
+              <option value="Jardim Planalto">
+                Jardim Planalto
+              </option>
+
+              <option value="Parque Primavera">
+                Parque Primavera
+              </option>
+
+
               <option value="Outro">
                 Outro
               </option>

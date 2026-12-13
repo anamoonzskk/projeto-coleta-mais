@@ -4,6 +4,7 @@
   --horarios-verde-suave: #e1ebdf;
   --horarios-fundo: #f4f5ed;
   --horarios-branco: #ffffff;
+  --horarios-dia-fundo: #edf1e9;
   --horarios-texto: #20372c;
   --horarios-muted: #607167;
   --horarios-borda: #e3e9e2;
@@ -363,9 +364,9 @@
   justify-content: center;
   gap: 7px;
   padding: 7px 2px;
-  border: 1px solid #e6ebe5;
+  border: 1px solid #dde6dd;
   border-radius: 12px;
-  background: #f8f9f6;
+  background: var(--horarios-dia-fundo);
   color: #58685e;
   text-align: center;
   transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
